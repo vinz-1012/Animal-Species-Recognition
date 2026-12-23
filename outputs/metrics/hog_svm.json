@@ -1,0 +1,19 @@
+{
+  "model_name": "HOG_ColorHist_LinearSVM",
+  "prep_mode": "enhanced",
+  "img_size": 128,
+  "feature_dim": 1814,
+  "svm_C": 0.1,
+  "train_samples": 18325,
+  "test_samples": 3927,
+  "accuracy": 0.462185,
+  "macro_precision": 0.430238,
+  "macro_recall": 0.428197,
+  "macro_f1": 0.428177,
+  "ms_per_image": 5.614,
+  "fps": 178.14,
+  "speed_eval_samples": 200,
+  "feature_extract_time_s": 161.51,
+  "train_time_s": 323.0,
+  "device": "CPU"
+}
