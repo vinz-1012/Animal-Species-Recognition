@@ -1,0 +1,16 @@
+torch
+torchvision
+opencv-python
+albumentations
+scikit-learn
+scikit-image
+joblib
+numpy
+pandas
+matplotlib
+seaborn
+Pillow
+streamlit
+imageio
+imageio-ffmpeg
+python-docx
