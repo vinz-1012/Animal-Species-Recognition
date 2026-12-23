@@ -1,0 +1,101 @@
+{
+  "source": "Kaggle Animals-10 (https://www.kaggle.com/datasets/alessiocorrado99/animals10)",
+  "total_scanned": 26179,
+  "corrupt_removed": 0,
+  "duplicate_removed": 0,
+  "unknown_class_dirs_skipped": 0,
+  "total_valid_unique": 26179,
+  "corrupt_examples": [],
+  "duplicate_examples": [],
+  "label_map": {
+    "cane": {
+      "en": "dog",
+      "vi": "Chó",
+      "desc": "Động vật có vú thuần hóa thuộc họ Chó (Canidae), đa dạng giống loài và tư thế."
+    },
+    "cavallo": {
+      "en": "horse",
+      "vi": "Ngựa",
+      "desc": "Động vật guốc lẻ thân cao, bờm dài, thường chụp ngoài đồng cỏ hoặc trường đua."
+    },
+    "elefante": {
+      "en": "elephant",
+      "vi": "Voi",
+      "desc": "Động vật trên cạn lớn nhất, đặc trưng bởi vòi dài, ngà và đôi tai lớn."
+    },
+    "farfalla": {
+      "en": "butterfly",
+      "vi": "Bướm",
+      "desc": "Côn trùng có hai cặp cánh rộng nhiều họa tiết màu sắc, thường đậu trên hoa."
+    },
+    "gallina": {
+      "en": "chicken",
+      "vi": "Gà",
+      "desc": "Gia cầm có mào đỏ, mỏ ngắn, thân phủ lông vũ, hay xuất hiện ở sân vườn/nông trại."
+    },
+    "gatto": {
+      "en": "cat",
+      "vi": "Mèo",
+      "desc": "Động vật có vú nhỏ họ Mèo (Felidae), tai nhọn, mắt lớn, ria dài."
+    },
+    "mucca": {
+      "en": "cow",
+      "vi": "Bò",
+      "desc": "Gia súc lớn thân hình vạm vỡ, có sừng/đốm lông, thường ở bãi cỏ hoặc chuồng trại."
+    },
+    "pecora": {
+      "en": "sheep",
+      "vi": "Cừu",
+      "desc": "Động vật nhai lại có bộ lông len xoăn dày màu trắng, xám hoặc nâu nhạt."
+    },
+    "ragno": {
+      "en": "spider",
+      "vi": "Nhện",
+      "desc": "Động vật chân khớp có 8 chân, thường chụp cận cảnh trên mạng nhện hoặc nền lá."
+    },
+    "scoiattolo": {
+      "en": "squirrel",
+      "vi": "Sóc",
+      "desc": "Động vật gặm nhấm nhỏ, đuôi xù dài, thường bám trên cành cây hoặc thảm cỏ."
+    }
+  },
+  "formats": {
+    "jpeg": 24209,
+    "jpg": 1919,
+    "png": 51
+  },
+  "channels": {
+    "3": 26128,
+    "4": 50,
+    "1": 1
+  },
+  "width_stats": {
+    "min": 60,
+    "median": 300.0,
+    "mean": 320.04,
+    "max": 6720
+  },
+  "height_stats": {
+    "min": 57,
+    "median": 225.0,
+    "mean": 252.63,
+    "max": 6000
+  },
+  "per_class_counts": {
+    "cane": 4863,
+    "cavallo": 2623,
+    "elefante": 1446,
+    "farfalla": 2112,
+    "gallina": 3098,
+    "gatto": 1668,
+    "mucca": 1866,
+    "pecora": 1820,
+    "ragno": 4821,
+    "scoiattolo": 1862
+  },
+  "split_counts": {
+    "train": 18325,
+    "val": 3927,
+    "test": 3927
+  }
+}
